@@ -121,10 +121,10 @@ export async function resolveTemplate(
 
   return {
     templateId: null,
-    title: String(variables.defaultTitle ?? "SKMG-HR notification"),
-    body: String(variables.defaultMessage ?? "You have a new SKMG-HR notification. Sign in to review it."),
-    safePreview: "You have a new SKMG-HR notification. Sign in to review it.",
-    actionLabel: "Open SKMG-HR",
+    title: String(variables.defaultTitle ?? "ORDEXA notification"),
+    body: String(variables.defaultMessage ?? "You have a new ORDEXA notification. Sign in to review it."),
+    safePreview: "You have a new ORDEXA notification. Sign in to review it.",
+    actionLabel: "Open ORDEXA",
     actionUrl: typeof variables.defaultActionUrl === "string" ? variables.defaultActionUrl : null,
   };
 }

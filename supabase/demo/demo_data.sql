@@ -1,4 +1,4 @@
--- SKMG-HR demo data: a fictional Nairobi company with about 18 staff, three branches,
+-- ORDEXA demo data: a fictional Nairobi company with about 18 staff, three branches,
 -- leave, attendance, notices, a survey with results, succession plans and more.
 -- Loads into the organisation your administrator login belongs to. Every row it adds
 -- has an id starting "de000000-", so demo_cleanup.sql removes exactly these and
@@ -97,7 +97,7 @@ begin
 
   -- noticeboard
   insert into announcements (id, org_id, title, body, audience, pinned, publish_at) values
-    (pg_temp.did(300), org, 'Welcome to SKMG-HR', 'All staff requests now go through SKMG-HR: leave, attendance corrections, timesheets and HR queries. Open My Space from the menu to start.', 'all', true, now() - interval '5 days'),
+    (pg_temp.did(300), org, 'Welcome to ORDEXA', 'All staff requests now go through ORDEXA: leave, attendance corrections, timesheets and HR queries. Open My Space from the menu to start.', 'all', true, now() - interval '5 days'),
     (pg_temp.did(301), org, 'December leave planning', 'Please submit year-end leave requests by the end of next week so managers can plan cover for every branch.', 'all', false, now() - interval '2 days'),
     (pg_temp.did(302), org, 'Managers: appraisal calibration', 'Calibration meetings run next week. Complete your team appraisals before then.', 'managers', false, now() - interval '1 day');
 
