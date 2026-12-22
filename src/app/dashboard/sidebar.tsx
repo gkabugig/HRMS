@@ -1,5 +1,6 @@
 "use client";
 
+import OrdexaLogo from "@/components/ui/ordexa-logo";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -195,12 +196,7 @@ export default function Sidebar({
     <>
       {/* Mobile top bar */}
       <div className="lg:hidden sticky top-0 z-40 flex items-center justify-between bg-[var(--sidebar-bg)] px-4 py-3 border-b border-[var(--sidebar-border)]">
-        <div className="flex items-center gap-2">
-          <div className="h-7 w-7 rounded-md bg-gradient-to-br from-brand-500 to-accent-500 flex items-center justify-center text-white text-xs font-bold">
-            H
-          </div>
-          <span className="text-white font-semibold text-sm tracking-tight">ORDEXA</span>
-        </div>
+        <OrdexaLogo tone="dark" size={26} />
         <div className="flex items-center gap-1.5">
           <div className="[&_button]:border-[var(--sidebar-border)] [&_button]:text-[var(--sidebar-text)] [&_button:hover]:border-white/30">
             <CommandSearch role={role} />
@@ -224,7 +220,7 @@ export default function Sidebar({
           <div className="fixed inset-0 bg-black/50" onClick={() => setMobileOpen(false)} />
           <div className="relative w-72 bg-[var(--sidebar-bg)] h-full flex flex-col">
             <div className="flex items-center justify-between px-4 py-4 border-b border-[var(--sidebar-border)]">
-              <span className="text-white font-semibold text-sm tracking-tight">ORDEXA</span>
+              <OrdexaLogo tone="dark" size={26} />
               <button onClick={() => setMobileOpen(false)} className="text-[var(--sidebar-text)] hover:text-white">
                 <X size={20} />
               </button>
@@ -237,14 +233,8 @@ export default function Sidebar({
 
       {/* Desktop sidebar */}
       <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 lg:fixed lg:inset-y-0 lg:left-0 bg-[var(--sidebar-bg)] border-r border-[var(--sidebar-border)]">
-        <div className="flex items-center gap-2.5 px-5 py-5">
-          <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 flex items-center justify-center text-white text-sm font-bold shadow-lg shadow-brand-600/30">
-            H
-          </div>
-          <div className="leading-tight">
-            <p className="text-white font-semibold text-sm tracking-tight">ORDEXA</p>
-            <p className="text-[10px] text-[var(--sidebar-text)] uppercase tracking-wider">Human Resources</p>
-          </div>
+        <div className="px-5 py-5">
+          <OrdexaLogo tone="dark" size={30} subtitle="Human Resources" />
         </div>
         {navLinks()}
         <SidebarFooter role={role} roleLabel={roleLabel} displayName={displayName} />

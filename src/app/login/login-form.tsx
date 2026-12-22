@@ -1,5 +1,6 @@
 "use client";
 
+import OrdexaLogo from "@/components/ui/ordexa-logo";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
@@ -55,10 +56,9 @@ export default function LoginForm({ canSetup }: { canSetup: boolean }) {
       <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-brand-600/30 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-accent-500/20 blur-3xl" />
       <div className="w-full max-w-sm bg-[var(--surface)] border border-[var(--border-subtle)] rounded-2xl shadow-xl shadow-black/20 p-8 relative">
-        <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 flex items-center justify-center text-white text-base font-bold shadow-lg shadow-brand-600/30 mb-4">
-          H
-        </div>
-        <h1 className="text-xl font-semibold text-neutral-900 dark:text-neutral-50 mb-1">ORDEXA</h1>
+        <div className="mb-5 dark:hidden"><OrdexaLogo tone="light" size={40} /></div>
+        <div className="mb-5 hidden dark:block"><OrdexaLogo tone="dark" size={40} /></div>
+        <h1 className="sr-only">ORDEXA</h1>
         <p className="text-sm text-neutral-500 dark:text-neutral-400 mb-6">
           {mode === "signin" ? "Sign in to continue" : "Create the first admin account"}
         </p>
